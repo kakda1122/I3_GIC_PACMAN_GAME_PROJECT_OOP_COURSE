@@ -1,0 +1,15 @@
+# Build output
+out/
+bin/
+*.class
+*.jar
+
+# Personal archive of old code and unrelated coursework (kept locally, not published)
+_archive/
+
+# Tooling
+.github/modernize/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
